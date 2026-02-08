@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Authentication in DRF</h1>
+    <p>Authentication in DRF verifies user identity for API access</p>
+    <p>click the button to get the list of authentications</p>
+    <button onclick="listAuth()">Types</button>
+    <ol id = "order">Auth Types</ol>
+
+    <h1>Permission</h1>
+    <button onclick="permission()">Types</button>
+    <ol id = "od">Permission Types</ol>
+    
+</body>
+
+<script>
+    // function listAuth(){
+
+    //     items = document.getElementById("order")
+    //     var result = document.createElement("li")
+    //     result.innerText = "Basic Authentication"
+    //     items.append(result)
+        
+    //     var result = document.createElement("li")
+    //     result.innerText = "Token Authentication"
+    //     items.append(result)
+    // }
+
+    function listAuth(){
+
+        items = document.getElementById("order")
+
+        const auths = ["Basic Authentication","Token Authentication","Session Authentication","JWT"]
+
+        for (let i of auths){
+
+            result = document.createElement("li")
+
+            result.innerText = i
+
+            items.append(result)
+        }
+    
+    }
+
+    function permission(){
+
+        items = document.getElementById("od")
+
+        const per = ["allowany","isauthenticate","isadminuser","isauthenticatedorReadonly"]
+
+        for (let i of per){
+
+            result = document.createElement("li")
+
+            result.innerText = i
+
+            items.append(result)
+        }
+    
+    }
+
+
+</script>
+</html>

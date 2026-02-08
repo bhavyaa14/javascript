@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading1">Javascript</h1>
+    <h2 id="hello">Document Object Model</h2>
+    <button onclick="changeText()">change text</button>
+    <button onclick="changeColor()">change color</button>
+</body>
+<script>
+
+    function changeText(){
+
+        document.getElementById("hello").innerText = "DOM"
+    }
+
+    // function changeColor(){
+
+    //     document.getElementById("heading1").style.color = "pink"
+    // }
+
+    function changeColor(){
+
+      const heading = document.getElementById("heading1")
+
+      if(heading.style.color == "pink"){
+
+        heading.style.color = "black"
+      }
+      else{
+
+         heading.style.color = "pink"
+
+      }
+       
+     }
+
+    function changeText(){
+
+      const text = document.getElementById("hello")
+
+      if(text.innerText == "Document Object Model"){
+
+        text.innerText = "DOM"
+      }
+      else{
+
+        text.innerText = "Document Object Model"
+      }
+       
+     }
+
+</script>
+</html>

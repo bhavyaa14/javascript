@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>List of technologies used in full stack</h1>
+    <p>click the button to show list of tech used</p>
+    <button onclick="Techlist()">Show list</button>
+    <button onclick="changecolor()">Changecolour</button>
+    <ol id="tech">Technologies</ol>
+
+</body>
+<script>
+    function Techlist(){
+
+        list = document.getElementById("tech")
+
+        techs = ["Git","Mysql","Api","react"]
+
+        for (i of techs){
+
+            items = document.createElement("li")
+
+            items.innerText = i
+
+            list.append(items)
+        }
+    }
+
+    function changecolor(){
+
+      heading = document.getElementById("tech")
+
+      if(heading.style.color == "red"){
+
+        heading.style.color = "black"
+      }
+      else{
+
+         heading.style.color = "red"
+
+      }
+       
+     }
+
+
+</script>
+</html>

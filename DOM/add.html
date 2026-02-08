@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Addition</h1>
+    <form action="">
+        <input type="number" id="number1" placeholder="Enter the first number">
+        <br><br>
+        <input type="number" id="number2" placeholder="Enter the second number">
+        <br><br>
+        <input type="text" id="result">
+
+        <button type="button" onclick="addition()">Sum</button>
+
+    </form>
+
+    <script>
+        function addition(){
+
+            num1 = document.getElementById("number1").value
+
+            num2 = document.getElementById("number2").value
+
+            let  sum = Number(num1) + Number(num2)
+
+            result = document.getElementById("result")
+
+            if(sum > 100){
+
+                result.value = "larger value"
+            }
+
+            else{
+
+                result.value = sum
+            }
+
+
+        }
+
+
+    </script>
+</body>
+</html>

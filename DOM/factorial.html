@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Factorial</h1>
+
+     <form action="">
+        <input type="number" id="num" placeholder="Enter the first number">
+        <br><br>
+        <input type="text" id="result">
+
+        <button type="button" onclick="factorial()">Factorial</button>
+
+    </form>
+
+    <script>
+
+        function factorial(){
+
+            num = document.getElementById("num").value
+
+            let fact =1
+
+            for (i = 1; i <= num; i++){
+
+                fact = fact*i
+
+            }  
+
+             result = document.getElementById("result")
+
+            result.value = fact
+        
+        }
+       
+    </script>
+
+
+</body>
+</html>
